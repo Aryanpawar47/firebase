@@ -82,12 +82,12 @@ function App() {
 
         <input
           type="email"
-          placeholder="Enter Email"
+          placeholder="Enter  Email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
         />
 
-        <button type="submit..!">
+        <button type="submit">
 
           Register
 
